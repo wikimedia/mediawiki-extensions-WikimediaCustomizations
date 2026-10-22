@@ -1,9 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Eric Gardner"
+			"Eric Gardner",
+			"Daniel Erenrich"
 		]
 	},
+	"wikimediacustomizations-discordpreview-signals-contributors": "One item in the bar of statistics under the extract in the preview Discord shows for a Wikimedia page, giving how many people have edited it. Shown after a 👥 glyph and alongside the other signals-* items, so keep it short. Parameters:\n* $1 - the number of distinct editors",
+	"wikimediacustomizations-discordpreview-signals-last-edited": "One item in the bar of statistics under the extract in the preview Discord shows for a Wikimedia page, giving when it was last edited. Shown after a 🕐 glyph, so keep it short. Parameters:\n* $1 - the time of the last edit, as markup Discord renders in the reader's own language and time zone, e.g. \"2 hours ago\". Leave it as $1; it is not text and cannot be reworded.",
+	"wikimediacustomizations-discordpreview-signals-views": "One item in the bar of statistics under the extract in the preview Discord shows for a Wikimedia page, giving how often it was viewed over the preceding 30 days. Shown after a 📈 glyph, so keep it short. Parameters:\n* $1 - the number of views, abbreviated for display, e.g. \"4.7K\"\n* $2 - the same number unabbreviated, for {{PLURAL:}} only; do not show it",
+	"wikimediacustomizations-discordpreview-footer-tagline": "Second line of the footer in the preview Discord shows for a Wikimedia page, inviting the reader to contribute. Parameters:\n* $1 - the name of the wiki, e.g. {{int:sitename}}",
+	"wikimediacustomizations-discordpreview-footer-learn-more": "Label of the link in the footer of the preview Discord shows for a Wikimedia page, leading to a page about how to contribute.\n{{Identical|Learn more}}",
 	"wikimediacustomizations-discordsurvey-question": "Multi-select question shown in a QuickSurvey to readers who arrived on the page from a Discord preview link, asking why they came to Wikipedia. Placeholder wording pending final survey content.",
 	"wikimediacustomizations-discordsurvey-answer-trust": "Survey answer: the reader came to Wikipedia because they trust it as a source.",
 	"wikimediacustomizations-discordsurvey-answer-learn-more": "Survey answer: the reader wants to learn more about the topic.",

@@ -21,12 +21,14 @@
 					"services": [
 						"PageRestHelperFactory",
 						"TitleFactory",
-						"UrlUtils",
 						"ParserOutputAccess",
-						"PageProps",
-						"RepoGroup",
 						"MainWANObjectCache",
-						"WikimediaCustomizations.Config"
+						"WikimediaCustomizations.Config",
+						"WikimediaCustomizations.AttributionDataBuilder",
+						"ContentLanguage",
+						"MainConfig",
+						"WikimediaCustomizations.PreviewImageSelector",
+						"UrlUtils"
 					],
 					"optional_services": [
 						"ParserMigration.Oracle"
