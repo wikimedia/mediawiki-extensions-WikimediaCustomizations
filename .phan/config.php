@@ -14,6 +14,7 @@ $dirs = [
 	'../../extensions/IPReputation',
 	'../../extensions/LoginNotify',
 	'../../extensions/OATHAuth',
+	'../../extensions/PageImages',
 	'../../extensions/PageViewInfo',
 	'../../extensions/ParserMigration',
 	'../../extensions/TestKitchen',

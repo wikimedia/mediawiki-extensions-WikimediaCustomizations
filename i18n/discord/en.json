@@ -1,9 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Eric Gardner"
+			"Eric Gardner",
+			"Daniel Erenrich"
 		]
 	},
+	"wikimediacustomizations-discordpreview-signals-contributors": "$1 {{PLURAL:$1|contributor|contributors}}",
+	"wikimediacustomizations-discordpreview-signals-last-edited": "Last edited $1",
+	"wikimediacustomizations-discordpreview-signals-views": "$1 {{PLURAL:$2|view|views}} this month",
+	"wikimediacustomizations-discordpreview-footer-tagline": "$1 is written by millions of volunteers. You can contribute too!",
+	"wikimediacustomizations-discordpreview-footer-learn-more": "Learn more",
 	"wikimediacustomizations-discordsurvey-question": "Why did you come to Wikipedia (select all that apply)",
 	"wikimediacustomizations-discordsurvey-answer-trust": "Trust in Wikipedia as a source",
 	"wikimediacustomizations-discordsurvey-answer-learn-more": "Learn more about a topic",

@@ -7,6 +7,7 @@ use MediaWiki\Extension\WikimediaCustomizations\Attribution\Contributors\NullCon
 use MediaWiki\Extension\WikimediaCustomizations\Attribution\FlaggedRevsReferenceCountProvider;
 use MediaWiki\Extension\WikimediaCustomizations\Attribution\ParsoidReferenceCountProvider;
 use MediaWiki\Extension\WikimediaCustomizations\BadEmailDomain\BadEmailDomainChecker;
+use MediaWiki\Extension\WikimediaCustomizations\Discord\PreviewImageSelector;
 use MediaWiki\Extension\WikimediaCustomizations\PageTrending\PageviewTrendingRelativeStore;
 use MediaWiki\Extension\WikimediaCustomizations\PrivilegedGroups\PrivilegedGroups;
 use MediaWiki\Logger\LoggerFactory;
@@ -87,6 +88,19 @@ return [
 			$services->getLanguageNameUtils(),
 			$services->getSpecialPageFactory(),
 			$pageViewService
+		);
+	},
+
+	'WikimediaCustomizations.PreviewImageSelector' => static function (
+		MediaWikiServices $services
+	): PreviewImageSelector {
+		return new PreviewImageSelector(
+			$services->getRepoGroup(),
+			$services->getUrlUtils(),
+			$services->getParserOutputAccess(),
+			$services->getExtensionRegistry()->isLoaded( 'PageImages' )
+				? $services->get( 'PageImages.PageImageCandidateProcessor' )
+				: null
 		);
 	},
 
