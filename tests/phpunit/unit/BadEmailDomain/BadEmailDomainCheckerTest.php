@@ -25,10 +25,18 @@ class BadEmailDomainCheckerTest extends MediaWikiUnitTestCase {
 
 	public static function provideGetDomain() {
 		return [
-			[ 'john.doe@gmail.com', 'gmail.com' ],
-			[ 'foo@bar.boom', 'bar.boom' ],
-			[ '', false ],
-			[ 'a@b@c.d', 'c.d' ],
+			'Standard gmail email' => [ 'john.doe@gmail.com', 'gmail.com' ],
+			'Email under a non-standard domain' => [ 'foo@bar.boom', 'bar.boom' ],
+			'Empty string' => [ '', false ],
+			'Multiple @ signs' => [ 'a@b@c.d', 'c.d' ],
+			'Email with slash' => [ 'spam/1@evil.com', 'evil.com' ],
+			'Email with question mark' => [ 'spam?@evil.com', 'evil.com' ],
+			'Email with hash' => [ 'spam#@evil.com', 'evil.com' ],
+			'Email with uppercase domain' => [ 'spam@EVIL.COM', 'EVIL.COM' ],
+			'No at sign' => [ 'no-at-sign', false ],
+			'Trailing at sign' => [ 'trailing@', false ],
+			'Trailing newline' => [ "spam@evil.com\n", 'evil.com' ],
+			'Trailing CRLF' => [ "spam@evil.com\r\n", 'evil.com' ],
 		];
 	}
 
@@ -50,9 +58,11 @@ class BadEmailDomainCheckerTest extends MediaWikiUnitTestCase {
 
 	public static function provideIsBad() {
 		return [
-			[ 'good.com', false ],
-			[ 'evil.com', true ],
-			[ 'shady.net', true ],
+			'Domain not on bad domains list' => [ 'good.com', false ],
+			'evil.com domain' => [ 'evil.com', true ],
+			'shady.net domain' => [ 'shady.net', true ],
+			'Uppercase evil domain' => [ 'EVIL.COM', true ],
+			'Uppercase shady domain' => [ 'Shady.Net', true ],
 		];
 	}
 
