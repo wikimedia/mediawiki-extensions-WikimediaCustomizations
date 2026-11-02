@@ -20,7 +20,7 @@ class BadEmailDomainChecker {
 	 * @param string $domain The domain part of an email address (e.g. `gmail.com`).
 	 */
 	public function isBad( string $domain ): bool {
-		return array_key_exists( $domain, $this->getBlockedHosts() );
+		return array_key_exists( strtolower( $domain ), $this->getBlockedHosts() );
 	}
 
 	/**
@@ -28,11 +28,12 @@ class BadEmailDomainChecker {
 	 * @return string|false Domain, or false if the address couldn't be parsed.
 	 */
 	public function getDomain( string $email ): string|false {
-		$emailBits = parse_url( 'mailto://' . $email );
-		if ( !$emailBits || !isset( $emailBits['host'] ) || !$emailBits['host'] ) {
+		$atPos = strrpos( $email, '@' );
+		if ( $atPos === false ) {
 			return false;
 		}
-		return $emailBits['host'];
+		$domain = trim( substr( $email, $atPos + 1 ) );
+		return $domain !== '' ? $domain : false;
 	}
 
 	/**
@@ -52,8 +53,11 @@ class BadEmailDomainChecker {
 				] );
 				return [];
 			}
-			$domains = array_filter( explode( PHP_EOL, $text ), static fn ( $l ) => strlen( $l ) > 0 );
-			return array_fill_keys( $domains, true );
+			$domains = array_filter(
+				array_map( 'trim', explode( "\n", $text ) ),
+				static fn ( $l ) => strlen( $l ) > 0
+			);
+			return array_fill_keys( array_map( 'strtolower', $domains ), true );
 		} );
 	}
 
