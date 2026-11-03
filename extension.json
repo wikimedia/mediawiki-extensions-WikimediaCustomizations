@@ -127,16 +127,10 @@
 			"class": "MediaWiki\\Extension\\WikimediaCustomizations\\DonorIdentification\\DonorIdentificationHookHandler",
 			"services": [
 				"UserOptionsManager"
-			],
-			"optional_services": [
-				"TestKitchen.ExperimentManager"
 			]
 		},
 		"donoridentification-donorbadge": {
 			"class": "MediaWiki\\Extension\\WikimediaCustomizations\\DonorIdentification\\DonorIdentificationDonorBadgeHookHandler",
-			"services": [
-				"ExtensionRegistry"
-			],
 			"optional_services": [
 				"TestKitchen.ExperimentManager"
 			]

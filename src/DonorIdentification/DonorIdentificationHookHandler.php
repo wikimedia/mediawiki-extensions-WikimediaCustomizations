@@ -3,7 +3,6 @@ namespace MediaWiki\Extension\WikimediaCustomizations\DonorIdentification;
 
 use MediaWiki\Auth\Hook\LocalUserCreatedHook;
 use MediaWiki\Context\RequestContext;
-use MediaWiki\Extension\TestKitchen\Sdk\ExperimentManager;
 use MediaWiki\Output\Hook\BeforePageDisplayHook;
 use MediaWiki\Preferences\Hook\GetPreferencesHook;
 use MediaWiki\Specials\Hook\UserLoginCompleteHook;
@@ -27,10 +26,8 @@ class DonorIdentificationHookHandler implements
 	 */
 	private const CAMPAIGN_PREFIX = 'reader-donor-account';
 
-	/** @inheritDoc */
 	public function __construct(
 		private readonly UserOptionsManager $userOptionsManager,
-		private readonly ?ExperimentManager $experimentManager = null,
 	) {
 	}
 

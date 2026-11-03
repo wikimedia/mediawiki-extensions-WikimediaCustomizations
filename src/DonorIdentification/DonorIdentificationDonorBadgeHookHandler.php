@@ -2,22 +2,19 @@
 
 namespace MediaWiki\Extension\WikimediaCustomizations\DonorIdentification;
 
-use MediaWiki\MediaWikiServices;
+use MediaWiki\Extension\TestKitchen\Sdk\ExperimentManager;
 use MediaWiki\Output\Hook\BeforePageDisplayHook;
-use MediaWiki\Registration\ExtensionRegistry;
 
 class DonorIdentificationDonorBadgeHookHandler implements BeforePageDisplayHook {
 
 	public function __construct(
-		private readonly ExtensionRegistry $extensionRegistry,
+		private readonly ?ExperimentManager $experimentManager,
 	) {
 	}
 
 	/** @inheritDoc */
 	public function onBeforePageDisplay( $out, $skin ): void {
-		if ( ExtensionRegistry::getInstance()->isLoaded( 'TestKitchen' ) ) {
-			$experimentManager = MediaWikiServices::getInstance()->getService( 'TestKitchen.ExperimentManager' );
-
+		if ( $this->experimentManager !== null ) {
 			// Non-caching experiment
 			// No need to check TestKitchen extension or make changes to page output
 			if (
@@ -28,10 +25,9 @@ class DonorIdentificationDonorBadgeHookHandler implements BeforePageDisplayHook 
 			}
 
 			// Caching experiments
-			$experiment = $experimentManager->getExperiment( 'donor-delight-badge' );
+			$experiment = $this->experimentManager->getExperiment( 'donor-delight-badge' );
 			if (
 				// Limit to experiment treatment groups and ensure showing only to anonymous users.
-				$experiment &&
 				$experiment->getAssignedGroup() !== null &&
 				$out->getSkin()->getSkinName() === 'minerva' &&
 				$out->getUser()->isAnon()
