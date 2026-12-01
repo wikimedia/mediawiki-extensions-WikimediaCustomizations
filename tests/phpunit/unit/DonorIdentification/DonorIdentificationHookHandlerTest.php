@@ -26,6 +26,7 @@ class DonorIdentificationHookHandlerTest extends MediaWikiUnitTestCase {
 		$this->assertTrue( $hookHandler::validateDonorPreferenceValue( '' ) );
 		$this->assertTrue( $hookHandler::validateDonorPreferenceValue( '{ "value": 0 }' ) );
 		$this->assertTrue( $hookHandler::validateDonorPreferenceValue( '{ "value": 100 }' ) );
+		$this->assertTrue( $hookHandler::validateDonorPreferenceValue( '{ "value": 1, "timestamp": 1793989211111 }' ) );
 		$this->assertTrue( $hookHandler::validateDonorPreferenceValue( '{ "value": 100, "consent": "2025" }' ) );
 		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '{ "value": -1 }' ) );
 		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '5' ) );
@@ -35,6 +36,11 @@ class DonorIdentificationHookHandlerTest extends MediaWikiUnitTestCase {
 		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '{ "value": {} }' ) );
 		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '{ "value": [] }' ) );
 		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '{ "value": true }' ) );
+		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '{ "value": 1,"timestamp": [] }' ) );
+		$this->assertFalse( $hookHandler::validateDonorPreferenceValue( '{ "value": 1,"timestamp": 0 }' ) );
+		$this->assertFalse( $hookHandler::validateDonorPreferenceValue(
+			'{ "value": 1,"timestamp": "2026-05-05T20:29:02.894Z" }' )
+		);
 	}
 
 	public function testOnGetPreferencesWithoutDonorStatus(): void {

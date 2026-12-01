@@ -45,6 +45,13 @@ class DonorIdentificationHookHandler implements
 		$decoded = json_decode( $prefValue, true );
 		if ( $decoded && isset( $decoded['value'] ) ) {
 			$value = $decoded['value'];
+			// check timestamp
+			if ( array_key_exists( 'timestamp', $decoded ) ) {
+				$timestamp = $decoded['timestamp'];
+				if ( !is_int( $timestamp ) || $timestamp === 0 ) {
+					return false;
+				}
+			}
 			return is_int( $value ) && $decoded['value'] >= 0;
 		}
 		return false;
