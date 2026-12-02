@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Pikne"
+		]
+	},
+	"wikimediacustomizations-sharecard-dialog-title": "Jagamine",
+	"wikimediacustomizations-sharecard-link-copied": "Kopeeritud",
+	"wikimediacustomizations-sharecard-download": "Laadi alla",
+	"wikimediacustomizations-sharecard-generating": "Pildi genereerimine",
+	"wikimediacustomizations-sharecard-image-credit": "Pilt: $1 – $2",
+	"wikimediacustomizations-sharecard-image-credit-partial": "Pilt: $1",
+	"wikimediacustomizations-sharecard-references": "$2 {{PLURAL:$1|viide|viidet}}"
+}

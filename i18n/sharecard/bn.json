@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"আফতাবুজ্জামান"
+		]
+	},
+	"wikimediacustomizations-sharecard-dialog-title": "শেয়ার করুন",
+	"wikimediacustomizations-sharecard-copy-link": "লিঙ্ক অনুলিপি করুন",
+	"wikimediacustomizations-sharecard-link-copied": "অনুলিপি করা হয়েছে",
+	"wikimediacustomizations-sharecard-share": "শেয়ার করুন",
+	"wikimediacustomizations-sharecard-download": "ডাউনলোড করুন",
+	"wikimediacustomizations-sharecard-downloading": "ডাউনলোড করা হচ্ছে",
+	"wikimediacustomizations-sharecard-loading": "লোড করা হচ্ছে…",
+	"wikimediacustomizations-sharecard-generating": "চিত্র উৎপন্ন করা হচ্ছে",
+	"wikimediacustomizations-sharecard-share-text": "$1\n\n$3য় আরও পড়ুন: $2",
+	"wikimediacustomizations-sharecard-image-credit": "চিত্র: $1 - $2",
+	"wikimediacustomizations-sharecard-image-credit-partial": "চিত্র: $1",
+	"wikimediacustomizations-sharecard-references": "{{PLURAL:$1|$2টি তথ্যসূত্র}}"
+}
