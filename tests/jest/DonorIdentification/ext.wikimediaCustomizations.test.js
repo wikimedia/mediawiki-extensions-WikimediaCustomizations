@@ -71,7 +71,7 @@ describe( 'DonorIdentification', () => {
 	} );
 
 	test( 'recentlyDonated (now)', () => {
-		const created = Date.now() / 1000;
+		const created = Math.floor( Date.now() / 1000 );
 		global.mw = {
 			cookie: {
 				get: jest.fn(
@@ -83,7 +83,11 @@ describe( 'DonorIdentification', () => {
 				)
 			}
 		};
-		expect( recentlyDonated( 0 ) ).toBe( true );
+		expect( recentlyDonated() ).toBe( true );
+		expect( recentlyDonated( 1 ) ).toBe( true );
+		// Note it's impossible to have donated before 0 days so this should
+		// always return false.
+		expect( recentlyDonated( 0 ) ).toBe( false );
 	} );
 
 	test( 'recentlyDonated returns false when the hide cookie reason is not "donate"', () => {

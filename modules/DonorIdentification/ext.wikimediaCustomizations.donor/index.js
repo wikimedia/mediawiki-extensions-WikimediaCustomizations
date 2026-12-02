@@ -41,7 +41,8 @@ const getDonorRelationship = () => {
  * banner. Only a cookie whose reason is "donate" counts as a donation.
  *
  * @param {number} [maxDays] maximum full days since donation (integers are not supported)
- *  If the donation is 25 hours ago, it will return false for 1 day.
+ *  If the donation is 25 hours ago, it will return false for 1 day. If not provided the check
+ *  defaults to presence of the cookie. If 0 is passed, this will always return false.
  * @return {boolean}
  */
 const recentlyDonated = ( maxDays ) => {
@@ -61,7 +62,7 @@ const recentlyDonated = ( maxDays ) => {
 	if ( maxDays !== undefined ) {
 		const now = new Date();
 		const msPerDay = 1000 * 60 * 60 * 24;
-		return ( now - donationDate ) <= maxDays * msPerDay;
+		return ( now - donationDate ) < maxDays * msPerDay;
 	}
 	return true;
 };
