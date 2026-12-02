@@ -1,5 +1,5 @@
 const donor = require( 'ext.wikimediaCustomizations.donor' );
-const EXPERIMENT_NAME = 'donor-status-consent';
+const EXPERIMENT_NAME = 'de54-donor-status-consent-copy-comparison';
 // Default campaign used to attribute account creations from this dialog.
 const CAMPAIGN_PREFIX = 'reader-donor-account';
 const STORAGE_KEY_SUPPRESS_OVERLAY = 'wc-donor-account-creation-suppress-consent-overlay';
