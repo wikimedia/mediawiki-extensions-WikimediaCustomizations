@@ -12,4 +12,4 @@ const created = (
 $.cookie( 'centralnotice_hide_fundraising', JSON.stringify({"v":1,created,"reason":"donate"} ), { path: '/' } );
 ```
 
-Test using the url param `?campaign=reader-donor-account` or `?mpo=donor-status-consent:treatment` (if using cookie)
+Test using the url param `?campaign=reader-donor-account` or `?mpo=de54-donor-status-consent-copy-comparison:treatment` (if using cookie)

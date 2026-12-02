@@ -274,10 +274,10 @@ describe( 'donorAccountCreation init', () => {
 	} );
 
 	describe( 'experiment', () => {
-		test( 'requests the donor-status-consent experiment group', async () => {
+		test( 'requests the de54-donor-status-consent-copy-comparison experiment group', async () => {
 			setupMw( { isNamed: true } );
 			await init();
-			expect( mw.testKitchen.getExperiment ).toHaveBeenCalledWith( 'donor-status-consent' );
+			expect( mw.testKitchen.getExperiment ).toHaveBeenCalledWith( 'de54-donor-status-consent-copy-comparison' );
 		} );
 	} );
 
