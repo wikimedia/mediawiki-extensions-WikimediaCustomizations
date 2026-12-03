@@ -98,6 +98,10 @@
 		"WMCShareCardLicenseIcons": {
 			"description": "Content license icons for the share card, as a list of objects with 'src' and 'alt' keys. Each src must be a same-origin SVG, which the card recolors.",
 			"value": []
+		},
+		"WMCLoginInterstitialCallback": {
+			"description": "Callback that decides if the login/signup interstitial is shown for suspicious requests, to avoid starting sessions for them (T446330). Null (default) disables the interstitial. Return true to show the interstitial. Called with WebRequest as the only argument.",
+			"value": null
 		}
 	},
 	"DefaultUserOptions": {
@@ -156,6 +160,12 @@
 				"ExtensionRegistry"
 			]
 		},
+		"logininterstitial": {
+			"class": "MediaWiki\\Extension\\WikimediaCustomizations\\LoginInterstitial\\LoginInterstitialHookHandler",
+			"services": [
+				"WikimediaCustomizations.Config"
+			]
+		},
 		"securitylogs": {
 			"class": "MediaWiki\\Extension\\WikimediaCustomizations\\SecurityLogs\\SecurityLogsHookHandler",
 			"services": [
@@ -200,6 +210,8 @@
 		],
 		"PasswordPoliciesForUser": "privilegedgroups",
 		"GetSessionJwtData": "ratelimit",
+		"AuthPreserveQueryParams": "logininterstitial",
+		"SpecialPageBeforeExecute": "logininterstitial",
 		"BeforePageDisplay": [
 			"officeban",
 			"discord",

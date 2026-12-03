@@ -154,4 +154,14 @@ Wikimedia-specific overrides to the SuggestedInvestigations feature.
 
 Stores the set of pages currently trending relative to their own baseline pageviews.
 
+## LoginInterstitial
+
+* Folders:
+  - src/LoginInterstitial
+  - tests/phpunit/unit/LoginInterstitial
+* Contact: https://www.mediawiki.org/wiki/MediaWiki_Platform_Team
+
+Shows a confirmation interstitial on the login/signup forms for requests that are
+likely to be scrapers, to avoid starting sessions for them (T446330).
+
 ## ...
