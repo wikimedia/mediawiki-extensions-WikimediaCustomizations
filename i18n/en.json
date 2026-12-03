@@ -7,6 +7,7 @@
 	"wikimediacustomizations-desc": "The WikimediaCustomization extension hosts Wikimedia-specific hooks, messages and other site customizations.",
 
 	"wikimediacustomizations-bademaildomain-error": "Email addresses using $1 are not supported. Please choose another email provider.",
+	"wikimediacustomizations-logininterstitial-continue": "I solemnly swear I am not a robot",
 
 	"prefs-donor": "Donor status",
 	"wikimediacustomizations-donor-identify-label": "Would you like us to remember that you donated on your Wikipedia account? Toggling this off will remove this recognition and is irreversible.",

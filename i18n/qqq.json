@@ -6,6 +6,7 @@
 	},
 	"wikimediacustomizations-desc": "{{desc|name=WikimediaCustomizations|url=https://www.mediawiki.org/wiki/Extension:WikimediaCustomizations}}",
 	"wikimediacustomizations-bademaildomain-error": "Error message shown during registration or email address change when the email address is disallowed. $1 is the banned domain.",
+	"wikimediacustomizations-logininterstitial-continue": "Button shown on the login form when the request looks like a scraper.",
 	"prefs-donor": "{{Optional}}\nLegend of the donor status section on [[Special:Preferences]], shown under the personal information/email area.",
 	"wikimediacustomizations-donor-identify-label": "Label for the checkbox on [[Special:Preferences]] that lets a donor keep their account associated with their donor status.",
 	"wikimediacustomizations-donor-identify-help": "Description text shown below the donor identification checkbox on [[Special:Preferences]]. Placeholder copy for now.",
