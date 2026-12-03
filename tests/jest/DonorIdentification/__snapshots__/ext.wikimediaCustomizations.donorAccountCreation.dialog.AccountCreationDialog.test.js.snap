@@ -40,7 +40,7 @@ exports[`AccountCreationDialog for anonymous users matches the snapshot 1`] = `
         <p>
           wc-donor-account-creation-dialog-body 
           <a
-            href="wc-donor-account-creation-dialog-learn-url"
+            href="http://localhost/wc-donor-account-creation-dialog-learn-url"
             target="_blank"
           >
             wc-donor-account-creation-dialog-learn-label
@@ -119,7 +119,7 @@ exports[`AccountCreationDialog for authenticated users matches the snapshot 1`] 
         <p>
           wc-donor-account-creation-dialog-body 
           <a
-            href="wc-donor-account-creation-dialog-learn-url"
+            href="http://localhost/wc-donor-account-creation-dialog-learn-url"
             target="_blank"
           >
             wc-donor-account-creation-dialog-learn-label
@@ -182,7 +182,7 @@ exports[`AccountCreationDialog for users in the control group matches the snapsh
         <p>
           wc-donor-account-creation-dialog-body 
           <a
-            href="wc-donor-account-creation-dialog-learn-url"
+            href="http://localhost/wc-donor-account-creation-dialog-learn-url"
             target="_blank"
           >
             wc-donor-account-creation-dialog-learn-label
@@ -262,7 +262,7 @@ exports[`AccountCreationDialog for users in the treatment group matches the snap
         <p>
           wc-donor-account-creation-dialog-body 
           <a
-            href="wc-donor-account-creation-dialog-learn-url"
+            href="http://localhost/wc-donor-account-creation-dialog-learn-url"
             target="_blank"
           >
             wc-donor-account-creation-dialog-learn-label

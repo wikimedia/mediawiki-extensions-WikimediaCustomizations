@@ -11,7 +11,7 @@
 			<div
 				v-if="group !== 'control'"
 				class="ext-wc-donor-account-creation-dialog__benefits">
-				<p v-html="benefitsLabelText"></p>
+				<p>{{ benefitsLabelText }}</p>
 				<ul>
 					<li>{{ benefitsList1 }}</li>
 					<li>{{ benefitsList2 }}</li>
@@ -23,7 +23,7 @@
 					{{ bodyText }}
 					<a
 						target="_blank"
-						:href="$i18n( 'wc-donor-account-creation-dialog-learn-url' )">
+						:href="learnUrl">
 						{{ $i18n( 'wc-donor-account-creation-dialog-learn-label' ) }}
 					</a>
 				</p>
@@ -133,6 +133,16 @@ module.exports = exports = {
 		const titleText = computed( () => mw.msg( 'wc-donor-account-creation-dialog-title' ) );
 		const subtitleText = computed( () => mw.msg( 'wc-donor-account-creation-dialog-subtitle' ) );
 		const bodyText = computed( () => mw.msg( 'wc-donor-account-creation-dialog-body' ) );
+		// The URL comes from an interface message that admins can edit: only
+		// allow http(s), never javascript: or data:.
+		const learnUrl = computed( () => {
+			try {
+				const url = new URL( mw.msg( 'wc-donor-account-creation-dialog-learn-url' ), location.href );
+				return url.protocol === 'https:' || url.protocol === 'http:' ? url.href : null;
+			} catch ( e ) {
+				return null;
+			}
+		} );
 		const benefitsLabelText = computed( () => mw.msg( 'wc-donor-account-creation-dialog-benefits-label' ) );
 		const benefitsList1 = computed( () => mw.msg( 'wc-donor-account-creation-dialog-benefits-list-1' ) );
 		const benefitsList2 = computed( () => mw.msg( 'wc-donor-account-creation-dialog-benefits-list-2' ) );
@@ -195,6 +205,7 @@ module.exports = exports = {
 		}
 
 		return {
+			learnUrl,
 			open,
 			userIsAuthenticated,
 			fakeButtonClasses,
