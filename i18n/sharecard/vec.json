@@ -1,0 +1,21 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"wikimediacustomizations-sharecard-dialog-title": "Condividi",
+	"wikimediacustomizations-sharecard-copy-link": "Copia łigamento",
+	"wikimediacustomizations-sharecard-link-copied": "Copià",
+	"wikimediacustomizations-sharecard-share": "Condividi",
+	"wikimediacustomizations-sharecard-download": "Descarga",
+	"wikimediacustomizations-sharecard-downloading": "Descargamento in corso",
+	"wikimediacustomizations-sharecard-loading": "Cargamento…",
+	"wikimediacustomizations-sharecard-generating": "Creasion de l’imàjine",
+	"wikimediacustomizations-sharecard-share-text": "$1\n\nŁèxi de pì so $3: $2",
+	"wikimediacustomizations-sharecard-image-credit": "Imàjine: $1 - $2",
+	"wikimediacustomizations-sharecard-image-credit-partial": "Imàjine: $1",
+	"wikimediacustomizations-sharecard-license-pd": "Domìnio pùblego",
+	"wikimediacustomizations-sharecard-page-views-monthly": "{{PLURAL:$1|$2 vixita al mexe|$2 vixite al mexe}}",
+	"wikimediacustomizations-sharecard-references": "{{PLURAL:$1|$2 referensa|$2 referense}}"
+}

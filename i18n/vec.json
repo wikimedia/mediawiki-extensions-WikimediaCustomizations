@@ -1,0 +1,39 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"wikimediacustomizations-desc": "L’estension WikimediaCustomization ła ospita hook, mesaji e altre personałixasion de’l sito speçìfeghe par Wikimedia.",
+	"wikimediacustomizations-bademaildomain-error": "I indirisi email che dòpara $1 no i xe suportà. Siełi un altro fornidor de posta ełetrònega.",
+	"prefs-donor": "Stato de donador",
+	"wikimediacustomizations-donor-identify-label": "Vuto che tegnemo memoria de ła to donasion inte’l to conto Wikipedia? Desativar sta opsion el cava el riconosimento in modo ireversìbiłe.",
+	"wikimediacustomizations-donor-identify-help": "Cołegando un conto, te aceti che ła Wikimedia Foundation ła te ofra funsion par i donadori, riconoséndote in modo privato cofà sostenidor so’l sito e inte łe app de {{SITENAME}} co te ga fato l’aceso. [https://foundation.wikimedia.org/wiki/Legal:Donor%20experiences Sałvine de pì].",
+	"wikimediacustomizations-donor-unlink-confirm": "Sito sicuro de scołegar el to conto da’l stato de donador? Par ripristinarlo te gavarè da far na donasion nova.",
+	"wikimediacustomizations-donordelightbadge-badge-label": "Distintivo Wikiheart par ła to donasion",
+	"wikimediacustomizations-donordelightbadge-popover-heading": "Un distintivo pìcoło par ringrasiarte de ła to donasion!",
+	"wikimediacustomizations-donordelightbadge-popover-body-b": "Ła to xeneroxità ła juta a tegner Wikipedia łìbara e verta a łe persone de tuto el mondo.",
+	"wikimediacustomizations-donordelightbadge-popover-body-c": "<b>Prova a tocarlo.</b>",
+	"wikimediacustomizations-donordelightbadge-remove-btn": "Cava distintivo",
+	"wikimediacustomizations-donordelightbadge-dialog-title": "Cavar sto distintivo?",
+	"wikimediacustomizations-donordelightbadge-dialog-body": "Sto cor el xe un distintivo de ringrasiamento par ła to donasion. No se poł ripristinar el distintivo dopo averlo cavà.",
+	"wikimediacustomizations-donordelightbadge-dialog-primary-action": "Cava distintivo",
+	"wikimediacustomizations-donordelightbadge-dialog-default-action": "Tienło",
+	"wc-donor-account-creation-dialog-title": "Vuto che tegnemo memoria de ła to donasion inte’l to conto Wikipedia?",
+	"wc-donor-account-creation-dialog-title-treatment": "Permeti a Wikipedia de riconosarte cofà sostenidor",
+	"wc-donor-account-creation-dialog-subtitle": "Grasie par ła to donasion resente a Wikipedia!",
+	"wc-donor-account-creation-dialog-subtitle-treatment": "Grasie par ła to donasion resente! Savévito che te połi cołegar el to stato de donador a un conto Wikipedia?",
+	"wc-donor-account-creation-dialog-body": "Cołegando un conto, te aceti che ła Wikimedia Foundation ła te ofra funsion par i donadori, riconoséndote in modo privato cofà sostenidor so’l sito e inte łe app de Wikipedia co te ga fato l’aceso.",
+	"wc-donor-account-creation-dialog-learn-label": "Sałvine de pì",
+	"wc-donor-account-creation-dialog-benefits-label": "Cołegando un conto, te połi:",
+	"wc-donor-account-creation-dialog-benefits-label-treatment": "Cołegando un conto, te vegnarè riconosesto cofà donador e te podarè:",
+	"wc-donor-account-creation-dialog-benefits-list-1": "No védar pì i apełi xenerici par racołtar fondi",
+	"wc-donor-account-creation-dialog-benefits-list-2": "Resevar ajornamenti so l’inpato de’l to sostegno",
+	"wc-donor-account-creation-dialog-benefits-list-3": "Sblocar funsion so’l sito e inte łe app de Wikipedia",
+	"wc-donor-account-creation-dialog-benefits-list-1-treatment": "Vardar manco apełi par racołtar fondi so Wikipedia",
+	"wc-donor-account-creation-dialog-benefits-suffix-treatment": "Te ga soło da crear un conto Wikipedia o far l’aceso a chel che te ga za (se no te si za coneso). Ghe vołe un menuto.",
+	"wc-donor-account-creation-dialog-yes": "Sì",
+	"wc-donor-account-creation-dialog-no": "No, grasie",
+	"wc-donor-account-creation-dialog-later": "Ricòrdameło pì vanti",
+	"wc-donor-account-creation-success-message": "Da deso el to conto el recordarà che te ga donà. Te połi scołegarlo in cualsiasi momento inte łe [[Special:Preferences#mw-prefsection-personal-email|inpostasion]]."
+}
