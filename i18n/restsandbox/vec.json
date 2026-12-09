@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"restsandbox": "Àrea de prova REST",
+	"wikimediacustomizations-restsandbox-text": "Dòpara sta pàjina par provar łe API REST de MediaWiki. Łe ciamade da l’interfasa de prova łe interajise co i contenuti reałi de ła wiki e łe poł canbiar ła wiki. Varda ła [https://www.mediawiki.org/wiki/Special:MyLanguage/API:REST_API documentasion de l’API] par altri detaji so come dopararła.",
+	"wikimediacustomizations-restsandbox-disclaimer": "Te ga un parer so sta àrea de prova? Łàsało [https://www.mediawiki.org/wiki/MediaWiki_Interfaces_Team/Feature_Feedback/REST_Sandbox cua].<br />Nota: l’interfasa e łe voze de navegasion de l’àrea de prova no łe suporta ancora łe tradusion.",
+	"wikimediacustomizations-restsandbox-select-api": "Siełi l’API da esplorar.",
+	"wikimediacustomizations-restsandbox-no-specs-configured": "No xe stà configurà nissuna API REST da esplorar. Dòpara l’inpostasion RestSandboxSpecs.",
+	"wikimediacustomizations-restsandbox-no-such-api": "El paràmetro API fornìo no’l xe suportà: $1",
+	"wikimediacustomizations-restsandbox-jsonly": "Serve JavaScript par védar ła speçìfega REST."
+}
