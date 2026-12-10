@@ -4,6 +4,7 @@ const EXPERIMENT_NAME = 'de54-donor-status-consent-copy-comparison';
 const CAMPAIGN_PREFIX = 'reader-donor-account';
 const STORAGE_KEY_SUPPRESS_OVERLAY = 'wc-donor-account-creation-suppress-consent-overlay';
 const CURRENT_ACTIVE_CAMPAIGN = 'dsc-2';
+const enabledRate = require( './config.json' ).WMCDonorAccountCreation / 100;
 
 async function canCreateAccount() {
 	const api = new mw.Api();
@@ -20,10 +21,16 @@ async function canCreateAccount() {
 }
 
 function showSuccessMsg() {
-	mw.notify( mw.message( 'wc-donor-account-creation-success-message' ) );
+	mw.notify( mw.message( 'wc-donor-account-creation-success-message' ).text() );
 }
 
 async function init() {
+	// FIXME: Remove in January 2027
+	// The fundraising team needs a way to disable the donor consent workflow during
+	// the holiday period in case of any urgent issues.
+	if ( mw.message( 'wc-donor-account-creation-success-message' ).isDisabled() ) {
+		return;
+	}
 	// Handle user just returning from creating an account with consent.
 	if ( mw.util.getParamValue( 'newdonoraccount' ) ) {
 		const url = new URL( window.location.href );
@@ -45,11 +52,24 @@ async function init() {
 	const hasCampaignOverride = ( campaignParam && campaignParam.includes( CAMPAIGN_PREFIX ) );
 	const experiment = await mw.testKitchen.getExperiment( EXPERIMENT_NAME );
 	const variantGroup = experiment.getAssignedGroup();
-	const group = hasCampaignOverride ? 'treatment' : variantGroup;
+	const userIsInExperiment = variantGroup !== null;
+	const enabledForUserWithoutExperiment = mw.experiments.getBucket(
+		{
+			name: EXPERIMENT_NAME,
+			enabled: true,
+			buckets: {
+				enabled: enabledRate,
+				disabled: 1 - enabledRate
+			}
+		}, mw.user.sessionId() ) === 'enabled';
+	const shouldExpose = userIsInExperiment || enabledForUserWithoutExperiment;
+	// If the user is in experiment or we are using an email campaign always fall
+	// back to the control group.
+	const group = hasCampaignOverride || !userIsInExperiment ? 'control' : variantGroup;
 	const shouldSuppressOverlay = mw.storage.get( STORAGE_KEY_SUPPRESS_OVERLAY );
 	// Limit to users that donated in last 24 hrs.
 	const isEligible = hasCampaignOverride || (
-		donor.recentlyDonated( 1 ) && group !== null && !shouldSuppressOverlay
+		donor.recentlyDonated( 1 ) && shouldExpose && !shouldSuppressOverlay
 	);
 
 	// temporary accounts and anonymous users are always lacking consent
@@ -84,7 +104,7 @@ async function init() {
 			// (See Extension:Campaign CampaignsAuthenticationRequest)
 			// Since CAMPAIGN_PREFIX is 20 characters, experiment and group are abbreviated to
 			// fit this limit.
-			( group ? `${ CAMPAIGN_PREFIX }-${ CURRENT_ACTIVE_CAMPAIGN }-${ group.charAt( 0 ) }` : null );
+			( `${ CAMPAIGN_PREFIX }-${ CURRENT_ACTIVE_CAMPAIGN }-${ group ? group.charAt( 0 ) : 'x' }` );
 		// Lazy load the confirmation dialog module, then render it.
 		mw.loader.using( 'ext.wikimediaCustomizations.donorAccountCreation.dialog' )
 			.then( ( req ) => {
