@@ -53,6 +53,9 @@ describe( 'donorAccountCreation init', () => {
 			testKitchen: {
 				getExperiment: jest.fn( () => Promise.resolve( mockExperiment ) )
 			},
+			experiments: {
+				getBucket: jest.fn( () => overrides.bucket !== undefined ? overrides.bucket : 'disabled' )
+			},
 			util: {
 				getParamValue: jest.fn( ( name ) => {
 					if ( name === 'newdonoraccount' ) {
@@ -67,6 +70,7 @@ describe( 'donorAccountCreation init', () => {
 				} )
 			},
 			user: {
+				sessionId: () => 'donorAccountCreation.user-token',
 				isNamed: jest.fn( () => overrides.isNamed !== undefined ? overrides.isNamed : true ),
 				isAnon: jest.fn( () => overrides.isAnon !== undefined ? overrides.isAnon : true )
 			},
@@ -91,7 +95,10 @@ describe( 'donorAccountCreation init', () => {
 			hook: jest.fn( () => ( {
 				fire: jest.fn()
 			} ) ),
-			message: jest.fn( ( key ) => ( { key } ) ),
+			message: jest.fn( ( key ) => ( {
+				isDisabled: () => false,
+				text: () => key
+			} ) ),
 			notify: jest.fn(),
 			log: { warn: jest.fn() },
 			Api: jest.fn().mockImplementation( () => ( { ajax: mockAjax } ) ),
@@ -114,7 +121,7 @@ describe( 'donorAccountCreation init', () => {
 			await nextTick();
 			expect( mw.loader.using ).toHaveBeenCalledWith( DIALOG_MODULE );
 			expect( mockLaunch ).toHaveBeenCalledWith( {
-				group: 'treatment',
+				group: 'control',
 				showLater: false,
 				campaign: `foo-${ CAMPAIGN_PREFIX }-bar`,
 				storageKey: STORAGE_KEY_SUPPRESS_OVERLAY
@@ -319,7 +326,7 @@ describe( 'donorAccountCreation init', () => {
 
 			expect( mw.message ).toHaveBeenCalledWith( SUCCESS_MESSAGE_KEY );
 			expect( mw.notify ).toHaveBeenCalledTimes( 1 );
-			expect( mw.notify ).toHaveBeenCalledWith( { key: SUCCESS_MESSAGE_KEY } );
+			expect( mw.notify ).toHaveBeenCalledWith( SUCCESS_MESSAGE_KEY );
 		} );
 
 		test( 'does not launch the dialog', async () => {
@@ -336,6 +343,43 @@ describe( 'donorAccountCreation init', () => {
 			// Probe the experiment framework on the early-return path
 			// since we need to log account creation.
 			expect( mw.testKitchen.getExperiment ).not.toHaveBeenCalled();
+		} );
+	} );
+
+	describe( 'experiment bucket', () => {
+		test( 'can be disabled by disabling user message', async () => {
+			mw.message.mockImplementation( ( key ) => ( {
+				text: () => key,
+				isDisabled: () => true
+			} ) );
+			setupMw( { newdonoraccount: '1' } );
+			await init();
+			await nextTick();
+
+			expect( mockLaunch ).not.toHaveBeenCalled();
+		} );
+		test( 'does not launch if user is not in bucket', async () => {
+			mockRecentlyDonated.mockReturnValue( true );
+			setupMw( { bucket: 'disabled', isNamed: true, group: null } );
+			await init();
+			await nextTick();
+			expect( mockLaunch ).not.toHaveBeenCalled();
+		} );
+
+		test( 'does not launch if user is not a donor', async () => {
+			mockRecentlyDonated.mockReturnValue( false );
+			setupMw( { bucket: 'enabled', isNamed: true, group: null } );
+			await init();
+			await nextTick();
+			expect( mockLaunch ).not.toHaveBeenCalled();
+		} );
+
+		test( 'launches when the user is a recent donor and the experiment bucket is enabled', async () => {
+			mockRecentlyDonated.mockReturnValue( true );
+			setupMw( { bucket: 'enabled', isNamed: true, group: null } );
+			await init();
+			await nextTick();
+			expect( mockLaunch ).toHaveBeenCalled();
 		} );
 	} );
 } );

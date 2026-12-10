@@ -102,6 +102,10 @@
 		"WMCLoginInterstitialCallback": {
 			"description": "Callback that decides if the login/signup interstitial is shown for suspicious requests, to avoid starting sessions for them (T446330). Null (default) disables the interstitial. Return true to show the interstitial. Called with WebRequest as the only argument.",
 			"value": null
+		},
+		"WMCDonorAccountCreation": {
+			"description": "Percentage of users who see donor account creation features (including experiment).",
+			"value": 0
 		}
 	},
 	"DefaultUserOptions": {
@@ -270,13 +274,20 @@
 			"dependencies": [
 				"mediawiki.api",
 				"mediawiki.user",
+				"mediawiki.experiments",
 				"mediawiki.util",
 				"mediawiki.storage",
 				"ext.wikimediaEvents.testKitchen",
 				"ext.wikimediaCustomizations.donor"
 			],
 			"packageFiles": [
-				"DonorIdentification/ext.wikimediaCustomizations.donorAccountCreation/index.js"
+				"DonorIdentification/ext.wikimediaCustomizations.donorAccountCreation/index.js",
+				{
+					"name": "DonorIdentification/ext.wikimediaCustomizations.donorAccountCreation/config.json",
+					"config": [
+						"WMCDonorAccountCreation"
+					]
+				}
 			],
 			"messages": [
 				"wc-donor-account-creation-success-message"
