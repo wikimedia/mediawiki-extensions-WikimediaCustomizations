@@ -16,5 +16,6 @@
 	"wikimediacustomizations-sharecard-image-credit": "이미지: $1 - $2",
 	"wikimediacustomizations-sharecard-image-credit-partial": "이미지: $1",
 	"wikimediacustomizations-sharecard-license-pd": "퍼블릭 도메인",
-	"wikimediacustomizations-sharecard-page-views-monthly": "{{PLURAL:$1|$2회 조회 / 월}}"
+	"wikimediacustomizations-sharecard-page-views-monthly": "{{PLURAL:$1|$2회 조회 / 월}}",
+	"wikimediacustomizations-sharecard-references": "{{PLURAL:$1|$2개의 참고문헌}}"
 }
