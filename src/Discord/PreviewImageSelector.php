@@ -8,7 +8,6 @@ use MediaWiki\Page\ExistingPageRecord;
 use MediaWiki\Page\ParserOutputAccess;
 use MediaWiki\Parser\ParserOptions;
 use MediaWiki\Utils\UrlUtils;
-use PageImages\PageImageCandidate;
 use PageImages\PageImageCandidateProcessor;
 
 /**
@@ -82,11 +81,9 @@ class PreviewImageSelector {
 			return [];
 		}
 
-		$candidates = $status->getValue()->getExtensionData( 'pageImages' ) ?? [];
+		$candidates = $this->candidateProcessor->fetchImageCandidates( $status->getValue(), true );
 
-		return $this->candidateProcessor->rankImages(
-			array_map( [ PageImageCandidate::class, 'newFromArray' ], $candidates )
-		);
+		return $this->candidateProcessor->rankImages( $candidates['candidates'] ?? [] );
 	}
 
 	/**
