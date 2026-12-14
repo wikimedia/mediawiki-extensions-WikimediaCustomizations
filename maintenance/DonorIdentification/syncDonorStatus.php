@@ -142,7 +142,8 @@ class SyncDonorStatus extends Maintenance {
 	 * Note: if the script needs to exit because a row fails validation, we will fatal from in here
 	 *
 	 * @param false|array $row - the return value from fgetscsv
-	 * @return bool - false if a blank line, true otherwise (fatals if validation fails)
+	 * @return bool - false if a blank line or the email is invalid,
+	 *  true otherwise (fatals if validation fails)
 	 */
 	public function validateRow( false|array $row ): bool {
 		// if the csv parse fails, assume the worst and fatal
@@ -163,7 +164,10 @@ class SyncDonorStatus extends Maintenance {
 
 		// finally, validate the fields
 		if ( filter_var( $row[0], FILTER_VALIDATE_EMAIL ) === false ) {
-			$this->fatalError( "invalid email {$row[0]}" );
+			// Note this might fail for email addresses that do not conform to
+			// the international RFC 5322 email standard e.g.
+			// hi.@docomo.ne.jp
+			return false;
 		}
 
 		if ( filter_var( $row[1], FILTER_VALIDATE_INT ) === false ) {
