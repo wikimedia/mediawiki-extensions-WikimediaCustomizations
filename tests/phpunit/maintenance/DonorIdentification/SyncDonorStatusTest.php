@@ -211,10 +211,8 @@ class SyncDonorStatusTest extends MaintenanceBaseTestCase {
 	 * @covers \MediaWiki\Extension\WikimediaCustomizations\Maintenance\DonorIdentification\SyncDonorStatus::validateRow
 	 */
 	public function testValidateRow_invalidEmail() {
-		$this->expectCallToFatalError();
-		$this->expectOutputRegex( '/invalid email test/' );
-
-		$this->maintenance->validateRow( [ 'test', '0' ] );
+		$this->assertFalse( $this->maintenance->validateRow( [ 'test.@gmail.com', '0' ] ) );
+		$this->assertFalse( $this->maintenance->validateRow( [ 'test', '0' ] ) );
 	}
 
 	/**
