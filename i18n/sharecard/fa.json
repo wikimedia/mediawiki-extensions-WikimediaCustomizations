@@ -1,0 +1,27 @@
+{
+	"@metadata": {
+		"authors": [
+			"LProfo"
+		]
+	},
+	"wikimediacustomizations-sharecard-dialog-title": "هم‌رسانی",
+	"wikimediacustomizations-sharecard-copy-link": "کپی پیوند",
+	"wikimediacustomizations-sharecard-link-copied": "کپی شد",
+	"wikimediacustomizations-sharecard-share": "هم‌رسانی",
+	"wikimediacustomizations-sharecard-image-credit-partial": "تصویر: $1",
+	"wikimediacustomizations-sharecard-license-cc-by-1.0": "CC BY 1.0",
+	"wikimediacustomizations-sharecard-license-cc-sa-1.0": "CC SA 1.0",
+	"wikimediacustomizations-sharecard-license-cc-by-sa-1.0": "CC BY-SA 1.0",
+	"wikimediacustomizations-sharecard-license-cc-by-2.0": "CC BY 2.0",
+	"wikimediacustomizations-sharecard-license-cc-by-sa-2.0": "CC BY-SA 2.0",
+	"wikimediacustomizations-sharecard-license-cc-by-2.1": "CC BY 2.1",
+	"wikimediacustomizations-sharecard-license-cc-by-sa-2.1": "CC BY-SA 2.1",
+	"wikimediacustomizations-sharecard-license-cc-by-2.5": "CC BY 2.5",
+	"wikimediacustomizations-sharecard-license-cc-by-sa-2.5": "CC BY-SA 2.5",
+	"wikimediacustomizations-sharecard-license-cc-by-3.0": "CC BY 3.0",
+	"wikimediacustomizations-sharecard-license-cc-by-sa-3.0": "CC BY-SA 3.0",
+	"wikimediacustomizations-sharecard-license-cc-by-4.0": "CC BY 4.0",
+	"wikimediacustomizations-sharecard-license-cc-by-sa-4.0": "CC BY-SA 4.0",
+	"wikimediacustomizations-sharecard-license-cc0": "CC0",
+	"wikimediacustomizations-sharecard-license-pd": "دامنهٔ عمومی"
+}
