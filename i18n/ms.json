@@ -6,6 +6,7 @@
 	},
 	"wikimediacustomizations-desc": "Sambungan WikimediaCustomization menempatkan cangkuk, mesej dan penyesuaian tapak lain yang khusus untuk Wikimedia.",
 	"wikimediacustomizations-bademaildomain-error": "Alamat e-mel yang menggunakan $1 tidak disokong. Sila pilih pembekal e-mel lain.",
+	"wikimediacustomizations-logininterstitial-continue": "Saya bersumpah dengan bersungguh-sungguh yang saya bukannya robot",
 	"prefs-donor": "Status penderma",
 	"wikimediacustomizations-donor-identify-label": "Adakah anda mahu kami mengingati bahawa anda telah menderma di akaun Wikipedia anda? Menyahtogolkan hal ini akan membuang pengecaman ini dan tidak boleh dipulihkan.",
 	"wikimediacustomizations-donor-identify-help": "Dengan memautkan akaun, anda bersetuju dengan Yayasan Wikimedia yang menawarkan anda pengalaman berkaitan penderma dengan mengiktiraf anda secara peribadi sebagai penyokong di laman web dan aplikasi {{SITENAME}} semasa anda log masuk. [https://foundation.wikimedia.org/wiki/Legal:Donor%20experiences Ketahui lebih lanjut].",

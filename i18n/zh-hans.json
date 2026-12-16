@@ -11,6 +11,7 @@
 	},
 	"wikimediacustomizations-desc": "WikimediaCustomization（维基媒体自定义）扩展功能托管了Wikimedia（维基媒体）特有的钩子、消息和其他网站自定义功能。",
 	"wikimediacustomizations-bademaildomain-error": "不支持使用$1域名的电子邮件地址。请选择其他电子邮件服务提供商。",
+	"wikimediacustomizations-logininterstitial-continue": "我庄严宣誓，我不是机器人",
 	"prefs-donor": "捐赠者身份",
 	"wikimediacustomizations-donor-identify-label": "您是否希望我们在您的维基百科账户上记住您曾捐款？关闭此选项将移除此记录，且无法撤销。",
 	"wikimediacustomizations-donor-identify-help": "关联账户即表示您同意维基媒体基金会在您登录期间，通过在其网站和应用上私下表彰您为支持者，为您提供与捐赠者相关的体验。[https://foundation.wikimedia.org/wiki/Legal:Donor%20experiences 了解更多]。",
