@@ -104,7 +104,7 @@ async function init() {
 			// (See Extension:Campaign CampaignsAuthenticationRequest)
 			// Since CAMPAIGN_PREFIX is 20 characters, experiment and group are abbreviated to
 			// fit this limit.
-			( `${ CAMPAIGN_PREFIX }-${ CURRENT_ACTIVE_CAMPAIGN }-${ group ? group.charAt( 0 ) : 'x' }` );
+			( `${ CAMPAIGN_PREFIX }-${ CURRENT_ACTIVE_CAMPAIGN }-${ variantGroup ? variantGroup.charAt( 0 ) : 'x' }` );
 		// Lazy load the confirmation dialog module, then render it.
 		mw.loader.using( 'ext.wikimediaCustomizations.donorAccountCreation.dialog' )
 			.then( ( req ) => {
