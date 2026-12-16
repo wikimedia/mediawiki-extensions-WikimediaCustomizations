@@ -167,7 +167,8 @@
 		"logininterstitial": {
 			"class": "MediaWiki\\Extension\\WikimediaCustomizations\\LoginInterstitial\\LoginInterstitialHookHandler",
 			"services": [
-				"WikimediaCustomizations.Config"
+				"WikimediaCustomizations.Config",
+				"WikimediaCustomizations.LoginInterstitialLogger"
 			]
 		},
 		"securitylogs": {

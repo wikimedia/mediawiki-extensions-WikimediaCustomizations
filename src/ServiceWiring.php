@@ -13,6 +13,7 @@ use MediaWiki\Extension\WikimediaCustomizations\PrivilegedGroups\PrivilegedGroup
 use MediaWiki\Logger\LoggerFactory;
 use MediaWiki\MainConfigNames;
 use MediaWiki\MediaWikiServices;
+use Psr\Log\LoggerInterface;
 
 return [
 	'WikimediaCustomizations.Config' => static function ( MediaWikiServices $services ): Config {
@@ -26,6 +27,12 @@ return [
 			$services->get( 'WikimediaCustomizations.Config' ),
 			$services->getLocalServerObjectCache(),
 		);
+	},
+
+	'WikimediaCustomizations.LoginInterstitialLogger' => static function (
+		MediaWikiServices $services
+	): LoggerInterface {
+		return LoggerFactory::getInstance( 'LoginInterstitial' );
 	},
 
 	'WikimediaCustomizations.PrivilegedGroups' => static function (
