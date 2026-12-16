@@ -81,6 +81,7 @@ class SecurityLogsHookHandlerTest extends MediaWikiUnitTestCase {
 		$request->setHeaders( [
 			'x-trusted-request' => 'yes',
 			'x-is-browser' => '100',
+			'x-kapow-estimate' => '2',
 			'x-ua-contact' => 'example@example.com',
 			'x-ja3n' => 'abc123',
 			'x-ja4h' => 'def456',
@@ -95,6 +96,7 @@ class SecurityLogsHookHandlerTest extends MediaWikiUnitTestCase {
 		$this->assertArrayEquals( [
 			'x-trusted-request' => 'yes',
 			'x-is-browser' => '100',
+			'x-kapow-estimate' => '2',
 			'x-ua-contact' => 'example@example.com',
 			'x-ja3n' => 'abc123',
 			'x-ja4h' => 'def456',
