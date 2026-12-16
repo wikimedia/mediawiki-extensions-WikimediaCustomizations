@@ -46,6 +46,7 @@ class SecurityLogsHookHandler implements
 			// https://wikitech.wikimedia.org/wiki/CDN/Backend_api
 			'x-trusted-request',
 			'x-is-browser',
+			'x-kapow-estimate',
 			'x-ua-contact',
 			// https://gerrit.wikimedia.org/g/operations/puppet/+/production/modules/profile/files/cache/ja3n.lua
 			'x-ja3n',
