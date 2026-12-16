@@ -14,6 +14,7 @@ use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\User\User;
 use MediaWiki\Utils\MWTimestamp;
 use MediaWikiUnitTestCase;
+use Psr\Log\NullLogger;
 use Wikimedia\MWCryptHash;
 
 /**
@@ -33,10 +34,13 @@ class LoginInterstitialHookHandlerTest extends MediaWikiUnitTestCase {
 	}
 
 	private function newHandler( ?callable $callback ): LoginInterstitialHookHandler {
-		return new LoginInterstitialHookHandler( new HashConfig( [
-			'WMCLoginInterstitialCallback' => $callback,
-			MainConfigNames::SecretKey => 'secret',
-		] ) );
+		return new LoginInterstitialHookHandler(
+			new HashConfig( [
+				'WMCLoginInterstitialCallback' => $callback,
+				MainConfigNames::SecretKey => 'secret',
+			] ),
+			new NullLogger(),
+		);
 	}
 
 	/**
