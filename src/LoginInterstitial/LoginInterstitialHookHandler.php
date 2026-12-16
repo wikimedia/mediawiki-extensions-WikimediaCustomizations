@@ -8,6 +8,7 @@ use MediaWiki\Context\RequestContext;
 use MediaWiki\Html\Html;
 use MediaWiki\SpecialPage\Hook\SpecialPageBeforeExecuteHook;
 use MediaWiki\Utils\MWTimestamp;
+use Psr\Log\LoggerInterface;
 use Wikimedia\MWCryptHash;
 use Wikimedia\Timestamp\TimestampFormat;
 
@@ -25,6 +26,7 @@ class LoginInterstitialHookHandler implements
 
 	public function __construct(
 		private readonly Config $config,
+		private readonly LoggerInterface $logger,
 	) {
 	}
 
@@ -81,12 +83,17 @@ class LoginInterstitialHookHandler implements
 
 		// Secret callback decides whether to show the interstitial (return true to show it)
 		if ( !$callback( $request ) ) {
+			$this->logger->info( 'Login interstitial skipped because callback returned false',
+				$request->getSecurityLogContext() );
 			return true;
 		}
+
+		$this->logger->info( 'Showing login interstitial', $request->getSecurityLogContext() );
 
 		// Request looks suspicious. Replace the normal login page with a basic form that doesn't require a session.
 		$out->setArticleRelated( false );
 		$out->setRobotPolicy( 'noindex,nofollow' );
+		$out->disallowUserJs();
 		$out->setPageTitleMsg( $special->getDescription() );
 		$out->addHTML(
 			Html::rawElement( 'form', [ 'method' => 'POST' ],
