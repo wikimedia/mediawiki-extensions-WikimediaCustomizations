@@ -1,5 +1,0 @@
-{
-	"rules": {
-		"mediawiki/no-nodelist-unsupported-methods": "off"
-	}
-}
