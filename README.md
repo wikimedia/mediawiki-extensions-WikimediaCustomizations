@@ -1,9 +1,15 @@
-The WikimediaCustomizations extension is a catch-all for Wikimedia-specific classes, hooks, messages, maintenance scripts etc; anything that's too small to be worth a dedicated extension.
+# WikimediaCustomizations
+
+This extension is a catch-all for code specific to Wikimedia Foundation wikis, including classes, hooks, messages, maintenance scripts, and anything that is too small or too short-lived to be worth a dedicated extension.
 
 For more information see its [extension page][WikimediaCustomizations].
 
-If you want to add new functionality to it, please follow these rules:
-* Track ownership (see `OWNERS.md`)
-* Your code must not have any non-optional dependencies: generic wiki functionality should not give errors and tests should not fail if any extensions you rely on are not installed. (Use optional service dependencies, check `ExtensionRegistry::isLoaded()`, register modules conditionally from the ResourceLoaderRegisterModules hook, skip PHPUnit test when a dependency is missing etc.) This is important both for a good local development experience, and because WikimediaCustomizations is used on many different production wikis, some of which have an unusual selection of extensions.
+When you add new functionality, follow these rules:
+
+* Track code ownership in `OWNERS.md`
+
+* Your code must not have any non-optional dependencies. This is important both for a good local development experience, and because WikimediaCustomizations is used on many different production wikis, some of which have an unusual subset of extensions installed.
+  * MediaWiki core functionality must not give errors and unit tests must pass even if the extension you integrate with is not installed.
+  * Use optional service dependencies (`optional_services`), check `ExtensionRegistry::isLoaded()`, register modules conditionally from the ResourceLoaderRegisterModules hook, skip PHPUnit test when an optional dependency is missing, etc.
 
 [WikimediaCustomizations]: https://www.mediawiki.org/wiki/Extension:WikimediaCustomizations
