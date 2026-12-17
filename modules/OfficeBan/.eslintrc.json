@@ -1,8 +1,4 @@
 {
-	"root": true,
-	"extends": [
-		"../.eslintrc.json"
-	],
 	"rules": {
 		"no-jquery/no-global-selector": "warn",
 		"no-undef": "warn",
