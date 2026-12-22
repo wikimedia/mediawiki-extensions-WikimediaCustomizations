@@ -68,9 +68,17 @@ class SecurityLogsHookHandler implements
 			}
 		}
 
+		// https://wikitech.wikimedia.org/wiki/Requestctl
+		$requestCtlTags = $request->getHeader( 'X-Requestctl', WebRequest::GETHEADER_LIST ) ?: [];
+		$requestCtl = [];
+		foreach ( $requestCtlTags as $tag ) {
+			$requestCtl[$tag] = '1';
+		}
+
 		$context += [
 			'geocookie' => $request->getCookie( 'GeoIP', '' ),
 			'x-provenance' => $provenance,
+			'x-requestctl' => $requestCtl,
 		];
 	}
 

@@ -86,6 +86,7 @@ class SecurityLogsHookHandlerTest extends MediaWikiUnitTestCase {
 			'x-ja3n' => 'abc123',
 			'x-ja4h' => 'def456',
 			'x-provenance' => 'foo=bar;boom;baz=bang',
+			'x-requestctl' => 'filter1,filter2,filter3',
 		] );
 		$request->setCookie( 'GeoIP', 'London', '' );
 
@@ -102,6 +103,7 @@ class SecurityLogsHookHandlerTest extends MediaWikiUnitTestCase {
 			'x-ja4h' => 'def456',
 			'geocookie' => 'London',
 			'x-provenance' => [ 'foo' => 'bar', 'boom' => '', 'baz' => 'bang' ],
+			'x-requestctl' => [ 'filter1' => '1', 'filter2' => '1', 'filter3' => '1' ],
 		], $context, named: true );
 	}
 
