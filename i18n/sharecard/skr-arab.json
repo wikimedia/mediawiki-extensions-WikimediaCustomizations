@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"wikimediacustomizations-sharecard-dialog-title": "شیئر",
@@ -11,5 +12,9 @@
 	"wikimediacustomizations-sharecard-download": "ڈاؤن لوڈ",
 	"wikimediacustomizations-sharecard-downloading": "ڈاؤن لوڈ تھیندا پئے",
 	"wikimediacustomizations-sharecard-loading": "لوڈ تھین٘دا پئے۔۔۔",
-	"wikimediacustomizations-sharecard-image-credit-partial": "تصویر: $1"
+	"wikimediacustomizations-sharecard-generating": "تصویر بݨیندی پئی ہے",
+	"wikimediacustomizations-sharecard-share-text": "$1$3 تے مزید پڑھو: $2",
+	"wikimediacustomizations-sharecard-image-credit": "تصویر: $1 - $2",
+	"wikimediacustomizations-sharecard-image-credit-partial": "تصویر: $1",
+	"wikimediacustomizations-sharecard-references": "{{PLURAL:$1|$2 حوالہ|$2 حوالے}}"
 }

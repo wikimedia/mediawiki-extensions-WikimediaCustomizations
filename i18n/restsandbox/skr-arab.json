@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"restsandbox": "REST سینڈ بکس",
+	"wikimediacustomizations-restsandbox-text": "ایں صفحے کوں میڈیا وکی REST API نال تجربہ کرݨ کیتے ورتو۔ سینڈ بکس انٹرفیس راہیں کیتیاں API کالاں زندہ وکی مواد نال تعامل کریسن تے وکی کوں بدل سڳدن۔ API ورتݨ بارے مزید تفصیل کیتے [https://www.mediawiki.org/wiki/Special:MyLanguage/API:REST_API API دستاویز] ݙیکھو۔",
+	"wikimediacustomizations-restsandbox-disclaimer": "ایں سینڈ باکس بارے رائے اے؟ مہربانی کر تے او [https://www.mediawiki.org/wiki/MediaWiki_Interfaces_Team/Feature_Feedback/REST_Sandbox اتھاں] ݙیو۔<br />نوٹ: سینڈ باکس انٹرفیس تے نیویگیشن شئیں اڄاں ترجمے دی معاونت نئیں کریندیاں۔",
+	"wikimediacustomizations-restsandbox-select-api": "جانچݨ کیتے API چݨو۔",
+	"wikimediacustomizations-restsandbox-no-specs-configured": "جانچ کیتے کوئی REST API ترتیب کائنی ݙتا ڳیا۔ RestSandboxSpecs ترتیب ورتو۔",
+	"wikimediacustomizations-restsandbox-no-such-api": "ݙتا ڳیا API پیرامیٹر تعاون کائنی کریندا: $1",
+	"wikimediacustomizations-restsandbox-jsonly": "REST وضاحت ݙیکھݨ کیتے JavaScript لوڑ ہے۔"
+}

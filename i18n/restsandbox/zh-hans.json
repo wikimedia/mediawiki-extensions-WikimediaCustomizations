@@ -1,8 +1,15 @@
 {
 	"@metadata": {
 		"authors": [
-			"Lakejason0"
+			"Lakejason0",
+			"GuoPC"
 		]
 	},
-	"restsandbox": "REST沙盒"
+	"restsandbox": "REST沙盒",
+	"wikimediacustomizations-restsandbox-text": "您可以使用此页面来测试MediaWiki REST API。通过沙盒界面发起的API调用将会与实时wiki内容交互，并可能修改wiki。有关API用法的更多详细信息，请参阅[https://www.mediawiki.org/wiki/Special:MyLanguage/API:REST_API API文档]。",
+	"wikimediacustomizations-restsandbox-disclaimer": "对此沙盒存在任何反馈吗？请在[https://www.mediawiki.org/wiki/MediaWiki_Interfaces_Team/Feature_Feedback/REST_Sandbox 此处]留下反馈。<br />请注意：沙盒UI和导航项尚不支持翻译。",
+	"wikimediacustomizations-restsandbox-select-api": "请选择要探索的API。",
+	"wikimediacustomizations-restsandbox-no-specs-configured": "未配置任何用于探索的REST API。请使用RestSandboxSpecs设置。",
+	"wikimediacustomizations-restsandbox-no-such-api": "不支持给出的API参数：$1",
+	"wikimediacustomizations-restsandbox-jsonly": "需要启用JavaScript才能查看REST规范。"
 }

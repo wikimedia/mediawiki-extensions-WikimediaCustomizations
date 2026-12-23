@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"wikimediacustomizations-desc": "WikimediaCustomization توسیع Wikimedia خاص hooks، پیغاماں تے ٻیاں سائٹ خاص بݨاوݨاں کوں رکھدی ہے۔",
+	"wikimediacustomizations-bademaildomain-error": "$1 ورتݨ آلے ای میل پتے سہارا یافتہ نئیں۔ مہربانی کر تے ٻیا ای میل فراہم کنندہ چݨو۔",
+	"prefs-donor": "عطیہ دہندہ حالت",
+	"wikimediacustomizations-donor-identify-label": "کیا تساں چاہندے ہو اساں یاد رکھوں جو تساں اپݨے ویکیپیڈیا کھاتے تے عطیہ ݙتا؟ اینکوں بند کرݨ نال ایہ پچھاݨ ختم تھی ویسی تے ایہ ناقابل واپسی ہے۔",
+	"wikimediacustomizations-donor-identify-help": "کھاتہ جوڑ تے، تساں راضی تھیندے ہو جو Wikimedia Foundation تہاکوں عطیہ دہندہ متعلق تجربے ݙیوے، تہاکوں نجی طور تے {{SITENAME}} دی ویب سائٹ تے ایپس تے معاون سڄاݨ تے جݙاں تساں لاگ ان ہوو۔ [https://foundation.wikimedia.org/wiki/Legal:Donor%20experiences وڌيڪ ڄاݨو]۔",
+	"wikimediacustomizations-donor-unlink-confirm": "کیا تساں یقینی ہو جو تساں اپݨا کھاتہ عطیہ دہندہ دے طور تے الگ کرݨا چاہندے ہو؟ ایں طرح کرݨ دا مطلب ہوسی جو ایں کوں بحال کرݨ کیتے تہاکوں نواں عطیہ ݙیوݨا پوسی۔",
+	"wikimediacustomizations-donordelightbadge-badge-label": "تہاݙے عطیے کیتے Wikiheart بیج",
+	"wikimediacustomizations-donordelightbadge-popover-heading": "تہاݙے عطیے کیتے چھوٹا شکریہ بیج!",
+	"wikimediacustomizations-donordelightbadge-popover-body-b": "تہاݙی سخاوت Wikipedia کوں دنیا بھر دے لوکاں کیتے مفت تے کھلا رکھݨ وچ مدد کریندی ہے۔",
+	"wikimediacustomizations-donordelightbadge-popover-body-c": "<b>ایں کوں ٹیپ کرݨ دی کوشش کرو۔</b>",
+	"wikimediacustomizations-donordelightbadge-remove-btn": "بیج ہٹاؤ",
+	"wikimediacustomizations-donordelightbadge-dialog-title": "ایہہ بیج ہٹاؤ؟",
+	"wikimediacustomizations-donordelightbadge-dialog-body": "ایہہ دل تہاݙے عطیے کیتے شکریہ بیج ہے۔ ہٹاوݨ دے بعد بیج بحال نئیں تھی سڳدا۔",
+	"wikimediacustomizations-donordelightbadge-dialog-primary-action": "بیج ہٹاؤ",
+	"wikimediacustomizations-donordelightbadge-dialog-default-action": "ایں کوں رکھو",
+	"wc-donor-account-creation-dialog-title": "کیا تساں چاہندے ہو جو اساں یاد رکھوں جو تساں اپݨے Wikipedia کھاتے تے عطیہ ݙتا؟",
+	"wc-donor-account-creation-dialog-subtitle": "Wikipedia کوں تہاݙے حالیہ عطیے کیتے شکریہ!",
+	"wc-donor-account-creation-dialog-body": "کھاتہ جوڑ تے، تساں راضی تھیندے ہو جو Wikimedia Foundation تہاکوں عطیہ دہندہ متعلق تجربے ݙیوے، تہاکوں نجی طور تے Wikipedia دی ویب سائٹ تے ایپس تے معاون سڄاݨ تے جݙاں تساں لاگ ان ہوو۔",
+	"wc-donor-account-creation-dialog-learn-label": "وڌيڪ ڄاݨو",
+	"wc-donor-account-creation-dialog-benefits-label": "کھاتہ جوڑ تے، تساں کر سڳدے ہو:",
+	"wc-donor-account-creation-dialog-benefits-list-1": "عام فنڈ ریزنگ اپیلاں ݙیکھݨ بند کرو",
+	"wc-donor-account-creation-dialog-benefits-list-2": "اپݨے تعاون دے اثر بارے تازہ کاریاں گھنو",
+	"wc-donor-account-creation-dialog-benefits-list-3": "Wikipedia دی ویب سائٹ تے ایپس تے خصوصیات کھولو",
+	"wc-donor-account-creation-dialog-yes": "ہاں",
+	"wc-donor-account-creation-dialog-no": "نئیں، شکریہ",
+	"wc-donor-account-creation-dialog-later": "میکوں بعد وچ یاد کراؤ",
+	"wc-donor-account-creation-success-message": "تہاݙا کھاتہ ہݨ یاد رکھسی جو تساں عطیہ ݙتا ہے۔ تساں کہیں وی ویلے [[Special:Preferences#mw-prefsection-personal-email|ترجیحات]] وچ الگ کر سڳدے ہو۔"
+}
