@@ -1,8 +1,44 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"wikimediacustomizations-attribution-get-pages-signals-property-link": "ورقہ یوآرایل"
+	"wikimediacustomizations-attribution-rest-module-v0-beta-title": "Attribution API (Beta)",
+	"wikimediacustomizations-attribution-rest-module-v0-beta-desc": "Attribution API Wikimedia منصوبیاں وچ مواد کیتے چنگی ساخت آلے انتساب ڈیٹا فراہم کریندا ہے۔",
+	"wikimediacustomizations-attribution-endpoint-summ-get-pages-signals": "صفحے کیتے انتساب معلومات گھنو۔",
+	"wikimediacustomizations-attribution-endpoint-desc-get-pages-signals": "انتساب سگنل اوہ انفرادی عناصر ہن جیہڑے Wikimedia منصوبیاں کوں ݙسدا رکھدن جݙاں انہاں دا مواد بیرونی سیاق وچ سامݨے آوے۔ سگنل ذرائع دی براہ راست سڄاݨ تے انہاں تک رسائی ݙیندن، تے وادھو معلومات پیش کریندن جیہڑی آخری ورتݨ آلیاں کوں اوں علم دا جائزہ گھنݨ تے اوندے نال جڑݨ وچ مدد کریندی ہے جیندے نال اوہ ملدن۔\n\nانتساب سگنل کہیں وی Wikimedia مواد صفحے کیتے گھدے ونڄ سڳدن، پر زیادہ تر مضامین تے میڈیا فائلاں تے لاگو تھیندن۔ ساری معلومات ہر قسم دے صفحے کیتے واپس نئیں تھیسی؛ مثلاً، کریڈٹ صرف میڈیا فائلاں تے واپس تھیندے۔ صفحہ قسم دے فرق کوں گم ڈیٹا توں وکھ کرݨ کیتے، صرف ݙتی صفحہ قسم تے لاگو خانے جواب وچ شامل تھیندن، تے `null` قدراں اوں صورت وچ ورتیندین جتھاں ڈیٹا متوقع ہووے پر دستیاب نہ ہووے۔",
+	"wikimediacustomizations-attribution-get-pages-signals-property-essential": "ضروری انتساب سگنل",
+	"wikimediacustomizations-attribution-get-pages-signals-property-title": "صفحہ عنوان",
+	"wikimediacustomizations-attribution-get-pages-signals-property-credit": "فائل دا فنکار یا لکھاری",
+	"wikimediacustomizations-attribution-get-pages-signals-property-license": "مواد لائسنس",
+	"wikimediacustomizations-attribution-get-pages-signals-property-license-url": "لائسنس تفصیل دا لنک",
+	"wikimediacustomizations-attribution-get-pages-signals-property-license-title": "لائسنس ناں",
+	"wikimediacustomizations-attribution-get-pages-signals-property-link": "ورقہ یوآرایل",
+	"wikimediacustomizations-attribution-get-pages-signals-property-default-brand-marks": "وکی کیتے آئیکون تے لوگو",
+	"wikimediacustomizations-attribution-get-pages-signals-property-default-brand-marks-name": "برانڈ نشان ناں",
+	"wikimediacustomizations-attribution-get-pages-signals-property-default-brand-marks-url": "برانڈ نشان ڈاؤن لوڈ کرݨ دا URL",
+	"wikimediacustomizations-attribution-get-pages-signals-property-default-brand-marks-type": "برانڈ نشان دی قسم، جیویں `icon`، `logo`، یا `audio`",
+	"wikimediacustomizations-attribution-get-pages-signals-property-source-wiki": "وکی بارے تفصیل",
+	"wikimediacustomizations-attribution-get-pages-signals-property-source-wiki-site-name": "مقامی وکی ناں",
+	"wikimediacustomizations-attribution-get-pages-signals-property-source-wiki-project-family": "وکی دی قسم، جیویں `wikipedia` یا `wiktionary`",
+	"wikimediacustomizations-attribution-get-pages-signals-property-source-wiki-site-id": "وکی شناخت کنندہ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-source-wiki-site-language": "وکی دی مواد زبان، زبان کوڈ دے طور تے فارمیٹ کیتی",
+	"wikimediacustomizations-attribution-get-pages-signals-property-source-wiki-page-language": "صفحے دی مواد زبان، زبان کوڈ دے طور تے فارمیٹ کیتی",
+	"wikimediacustomizations-attribution-get-pages-signals-property-trust-and-relevance": "بھروسہ تے متعلقی نشان",
+	"wikimediacustomizations-attribution-get-pages-signals-property-last-modified": "ISO 8601 فارمیٹ وچ تازہ ترین اپ ڈیٹ دا ویلا مُہر",
+	"wikimediacustomizations-attribution-get-pages-signals-property-page-views": "پچھلے 30 ݙینہاں وچ صفحہ ݙیکھݨ دی تعداد",
+	"wikimediacustomizations-attribution-get-pages-signals-property-reference-count": "حوالے حوالے دی تعداد۔ ایہ خصوصیت فائل صفحیاں کیتے چھوڑ ݙتی ویندی ہے تے جے تعداد معلوم کائنی تھی سڳدی تاں `null` تھی سڳدی ہے۔",
+	"wikimediacustomizations-attribution-get-pages-signals-property-calls-to-action": "کارروائی کیتے سدّ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-donation-cta": "عطیے کیتے کارروائی دے سدّ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-donation-cta-default": "عطیے کیتے پہلے توں مقرر کارروائی دا سدّ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-donation-cta-foundation": "وکی میڈیا فاؤنڈیشن کوں عطیے کیتے کارروائی دا سدّ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-donation-cta-special": "خاص مہم کیتے عطیے کارروائی دا سدّ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-participation-cta-talk-page": "ڳالھ مہاڑ صفحے تے شرکت کیتے کارروائی دا سدّ",
+	"wikimediacustomizations-attribution-get-pages-signals-property-trending": "رجحان اشارے ݙکھیندن جݙاں ویکیپیڈیا مضمون وچ صفحہ ݙیکھݨ، ترمیم یا ݙوہیں دی ودھ مقدار تھئی۔ رجحان سرگرمی اکثر موجودہ واقعات نال جڑی ہوندی ہے۔",
+	"wikimediacustomizations-attribution-get-pages-signals-property-trending-top": "ݙکھیندا ہے جو ویکیپیڈیا مضمون پچھلے 24 گھنٹے وچ منصوبے دے سب توں ودھ پڑھے، سب توں ودھ ترمیم، یا ݙوہیں وچ درجہ رکھیندا ہئی",
+	"wikimediacustomizations-attribution-get-pages-signals-property-trending-top-read": "صفحہ ہݨ وکی منصوبے کیتے سب توں ودھ پڑھے 1000 صفحیاں وچ ہے۔",
+	"wikimediacustomizations-attribution-get-pages-signals-property-trending-top-edited": "صفحہ ہݨ وکی منصوبے کیتے سب توں ودھ ترمیم 100 صفحیاں وچ ہے، ترمیم دی تعداد دی بنیاد تے۔",
+	"wikimediacustomizations-attribution-get-pages-signals-property-trending-top-read-and-edited": "صفحہ ہݨ وکی منصوبے کیتے سب توں ودھ پڑھے 1000 تے سب توں ودھ ترمیم 100 صفحیاں وچ ہے۔"
 }
