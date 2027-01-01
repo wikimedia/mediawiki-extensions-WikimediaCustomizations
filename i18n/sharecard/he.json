@@ -15,6 +15,7 @@
 	"wikimediacustomizations-sharecard-share-text": "$1 \n\nלקריאה נוספת על $3: $2",
 	"wikimediacustomizations-sharecard-image-credit": "תמונה: $1 - $2",
 	"wikimediacustomizations-sharecard-image-credit-partial": "תמונה: $1",
+	"wikimediacustomizations-sharecard-license-pd": "נחלת הכלל",
 	"wikimediacustomizations-sharecard-page-views-monthly": "{{PLURAL:$1|צפייה לחודש|$2 צפיות לחודש}}",
 	"wikimediacustomizations-sharecard-references": "{{PLURAL:$1|הערת שוליים אחת|$2 הערות שוליים}}"
 }
